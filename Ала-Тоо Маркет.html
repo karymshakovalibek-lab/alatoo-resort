@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>Ала-Тоо Маркет: национальные товары Кыргызстана</title>
+<meta name="claude:search" content="Учебный интернет-магазин «Ала-Тоо Маркет» с национальными товарами Кыргызстана: войлочные изделия, ширдаки, калпаки, мёд, чай, курут, комуз и сувенирные юрты. Страницы: главная, о магазине с целевой аудиторией и рекламным постом, каталог из десяти товаров с фильтром по категориям, доставка и оплата, контакты. Цены и контакты условные. Светлая и тёмная темы." />
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light dark;
+--bg:#fbf7f0;--card:#fff;--text:#2b2118;--muted:#7a6a5a;--line:#e5d9c8;--red:#c8102e;--gold:#f2b705;--tile:#f6ecdc}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1a1410;--card:#261e18;--text:#f3e9dc;--muted:#b3a290;--line:#41362b;--red:#ef4b63;--gold:#f2b705;--tile:#33291f}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1a1410;--card:#261e18;--text:#f3e9dc;--muted:#b3a290;--line:#41362b;--red:#ef4b63;--gold:#f2b705;--tile:#33291f}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{font-family:Arial,sans-serif;background:var(--bg);color:var(--text);max-width:900px;margin:0 auto;padding:16px;line-height:1.55}
+header{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:bold;font-size:20px}.brand small{display:block;font-weight:normal;font-size:12px;color:var(--muted)}
+nav{display:flex;gap:6px;flex-wrap:wrap;margin-left:auto}
+nav button{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:16px;padding:6px 12px;font-size:14px;cursor:pointer}
+nav button.on{background:var(--red);border-color:var(--red);color:#fff}
+.card{background:var(--card);border-radius:12px;padding:20px;margin-bottom:16px;box-shadow:0 4px 16px rgba(0,0,0,.1)}
+.pg{display:none}.pg.on{display:block}
+h1{font-size:26px;margin:0 0 8px}h2{font-size:18px;margin:0 0 8px}p{margin:6px 0}li{margin:4px 0}
+.hero{background:linear-gradient(135deg,var(--red),#8f0b21);color:#fff;border-radius:12px;padding:28px;margin-bottom:16px}
+.hero p{opacity:.95}.btn{display:inline-block;background:var(--gold);color:#2b2118;border:none;border-radius:8px;padding:10px 18px;font-size:16px;font-weight:bold;cursor:pointer;margin-top:8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:12px}
+.p{border:1px solid var(--line);border-radius:10px;overflow:hidden;background:var(--card)}
+.ph{background:var(--tile);font-size:54px;text-align:center;padding:18px 0}.pb{padding:10px 12px}.pb b{display:block}.cat{font-size:12px;color:var(--muted)}.price{color:var(--red);font-weight:bold;margin-top:4px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.chip{background:transparent;color:var(--text);border:1px solid var(--line);border-radius:16px;padding:6px 12px;font-size:13px;cursor:pointer}.chip.on{background:var(--gold);border-color:var(--gold);color:#2b2118}
+.post{border:1px solid var(--line);border-radius:12px;padding:14px;background:var(--tile)}
+.scroll{overflow-x:auto}table{border-collapse:collapse;width:100%;min-width:380px}th,td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+footer{color:var(--muted);font-size:12px;text-align:center;margin-top:8px}
+</style>
+</head>
+<body>
+<header>
+<div class="brand"><svg width="48" height="48" viewBox="0 0 48 48" role="img" aria-label="Логотип Ала-Тоо Маркет"><circle cx="24" cy="24" r="23" fill="#c8102e"/><circle cx="24" cy="17" r="6" fill="#f2b705"/><path d="M4 38 17 20l7 9 6-8 14 17z" fill="#fff"/><path d="M17 20l-4 5 4-1 3 5z" fill="#dfe6ee"/></svg><div>Ала-Тоо Маркет<small>Национальные товары Кыргызстана</small></div></div>
+<nav id="nav"></nav>
+</header>
+
+<section class="pg on" id="home">
+<div class="hero"><h1>Традиции Кыргызстана с доставкой к вам домой</h1><p>Войлок, ширдаки, мёд, чай и сувениры от местных мастеров и производителей.</p><button class="btn" data-go="catalog" type="button">Смотреть каталог</button></div>
+<div class="card"><h2>Почему мы</h2><ul><li>Товары от кыргызстанских мастеров и фермеров.</li><li>Натуральные материалы и честные описания.</li><li>Доставка по Кыргызстану и подарочная упаковка.</li></ul></div>
+</section>
+
+<section class="pg" id="about">
+<div class="card"><h2>О магазине</h2><p>«Ала-Тоо Маркет» — интернет-магазин национальных товаров Кыргызстана. Мы объединяем мастеров и покупателей, которые хотят привнести в жизнь и в подарки частичку кыргызской культуры.</p><p><b>Слоган:</b> «Традиции Кыргызстана с доставкой к вам домой».</p></div>
+<div class="card"><h2>Целевая аудитория</h2><ul><li><b>Кто покупает:</b> жители городов, туристы, диаспора, компании, выбирающие корпоративные подарки.</li><li><b>Возраст:</b> 22–55 лет.</li><li><b>Потребности:</b> качественные национальные подарки и товары для дома, натуральные продукты, удобная доставка.</li></ul></div>
+<div class="card"><h2>Рекламный пост для Instagram</h2><div class="post"><p>🏔️ <b>Привет из Кыргызстана!</b></p><p>Тёплый ширдак, душистый иссык-кульский мёд и калпак, который знает толк в традициях. Всё это уже ждёт вас в «Ала-Тоо Маркет».</p><p>🎁 Подарочная упаковка бесплатно, доставка по всей стране.</p><p>#АлаТооМаркет #Кыргызстан #ручнаяработа #войлок #подарки</p></div><p class="cat">Баннер для Canva: красный фон, силуэт гор, слоган и кнопка «Заказать».</p></div>
+</section>
+
+<section class="pg" id="catalog">
+<div class="card"><h2>Каталог товаров</h2><div class="chips" id="chips"></div><div class="grid" id="grid"></div></div>
+</section>
+
+<section class="pg" id="delivery">
+<div class="card"><h2>Доставка</h2><div class="scroll"><table><tr><th>Способ</th><th>Срок</th><th>Стоимость</th></tr><tr><td>Курьер по Бишкеку</td><td>1–2 дня</td><td>150 сом</td></tr><tr><td>Доставка по Кыргызстану</td><td>3–5 дней</td><td>от 300 сом</td></tr><tr><td>Самовывоз</td><td>в день заказа</td><td>бесплатно</td></tr></table></div><p class="cat">При заказе от 5 000 сом доставка бесплатная (условные данные).</p></div>
+<div class="card"><h2>Оплата</h2><ul><li>Наличными курьеру.</li><li>Банковской картой на сайте или курьеру.</li><li>Электронные кошельки и мобильный банкинг.</li></ul></div>
+</section>
+
+<section class="pg" id="contacts">
+<div class="card"><h2>Контакты</h2><ul><li>Телефон / WhatsApp: +996 555 00 00 00</li><li>Email: info@alatoo-market.example</li><li>Адрес: г. Бишкек, ул. Примерная, 1</li><li>Instagram: @alatoo.market</li><li>Часы работы: ежедневно с 9:00 до 19:00</li></ul><p class="cat">Данные условные, для учебного проекта.</p></div>
+</section>
+<footer>© Ала-Тоо Маркет · учебный проект</footer>
+
+<script>
+const P=[["Ала-кийиз (войлочный ковёр)","Дом и декор","🟥",4500,"Традиционный войлочный ковёр с орнаментом."],["Ширдак ручной работы","Дом и декор","🧶",9800,"Лоскутный войлочный ковёр, мастера из Иссык-Куля."],["Калпак мужской","Одежда","🎩",700,"Национальный войлочный головной убор."],["Войлочный шарф","Одежда","🧣",1200,"Тёплый шарф из шерсти и войлока."],["Войлочные тапочки","Одежда","🥿",650,"Мягкие домашние тапочки из натурального войлока."],["Иссык-кульский мёд, 500 г","Продукты","🍯",600,"Натуральный горный мёд."],["Чайный сбор «Иссык-Куль»","Продукты","🍵",350,"Облепиха и горные травы, 100 г."],["Курут, 250 г","Продукты","⚪",250,"Сушёные солёные шарики из кисломолочного продукта."],["Комуз сувенирный","Сувениры","🎸",2800,"Уменьшенная копия национального инструмента."],["Сувенирная юрта","Сувениры","⛺",900,"Миниатюра юрты ручной работы."]];
+const pages=[["home","Главная"],["about","О магазине"],["catalog","Каталог"],["delivery","Доставка и оплата"],["contacts","Контакты"]];
+const nav=document.getElementById("nav");
+pages.forEach(p=>{const b=document.createElement("button");b.type="button";b.dataset.p=p[0];b.textContent=p[1];b.onclick=()=>{location.hash=p[0]};nav.appendChild(b)});
+function show(){let h=location.hash.slice(1);if(!pages.some(p=>p[0]==h))h="home";
+ document.querySelectorAll(".pg").forEach(s=>s.classList.toggle("on",s.id==h));
+ nav.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.dataset.p==h));window.scrollTo(0,0)}
+window.addEventListener("hashchange",show);show();
+document.querySelectorAll("[data-go]").forEach(b=>b.onclick=()=>{location.hash=b.dataset.go});
+const cats=["Все",...new Set(P.map(p=>p[1]))],chips=document.getElementById("chips"),grid=document.getElementById("grid");
+function draw(c){chips.querySelectorAll("button").forEach(b=>b.classList.toggle("on",b.textContent==c));
+ grid.innerHTML=P.filter(p=>c=="Все"||p[1]==c).map(p=>`<div class="p"><div class="ph" role="img" aria-label="${p[0]}">${p[2]}</div><div class="pb"><b>${p[0]}</b><span class="cat">${p[1]}</span><p>${p[4]}</p><div class="price">${p[3].toLocaleString("ru-RU")} сом</div></div></div>`).join("")}
+cats.forEach(c=>{const b=document.createElement("button");b.type="button";b.className="chip";b.textContent=c;b.onclick=()=>draw(c);chips.appendChild(b)});draw("Все");
+</script>
+</body>
+</html>
